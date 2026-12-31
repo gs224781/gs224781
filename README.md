@@ -11,7 +11,7 @@ Rust Android Kotlin Liquid Glass
 
 
 
-🎵 Мой главный проект  ·  ⬇️ Скачать APK v1.0.6  ·  📦 Releases
+🎵 Мой главный проект  · href="https://github.com/gs224781/zvykoletYandexmysic/releases/download/v1.0.8/default.apk"><b>Скачать APK ⬇️  ·  📦 Releases
 
 </div>
 
